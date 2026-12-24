@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "addon": "nvda_sistem_asistani",
+  "display_name": "NVDA Sistem Asistanı",
+  "latest_version": null,
+  "minimum_nvda_version": "2024.1.0",
+  "download_url": null,
+  "sha256": null,
+  "release_notes_url": null,
+  "published": false
+}
