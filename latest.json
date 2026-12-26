@@ -2,10 +2,10 @@
   "schema_version": 1,
   "addon": "nvda_sistem_asistani",
   "display_name": "NVDA Sistem Asistanı",
-  "latest_version": "0.9.49",
+  "latest_version": "0.9.50",
   "minimum_nvda_version": "2024.1.0",
-  "download_url": "https://github.com/klavyecisavas/nvda-sistem-asistani-releases/releases/download/v0.9.49/nvda_sistem_asistani-0.9.49.nvda-addon",
-  "sha256": "fec6c5488388d20dbdabb3073b726c016c8a259886a54c3fb2ab52ebb5f4c5d8",
-  "release_notes_url": "https://github.com/klavyecisavas/nvda-sistem-asistani-releases/releases/tag/v0.9.49",
+  "download_url": "https://github.com/klavyecisavas/nvda-sistem-asistani-releases/releases/download/v0.9.50/nvda_sistem_asistani-0.9.50.nvda-addon",
+  "sha256": "e25676f69175767ba234011ffca56e88ed701d0cb4d2bdc3650c9e9a1cf62c72",
+  "release_notes_url": "https://github.com/klavyecisavas/nvda-sistem-asistani-releases/releases/tag/v0.9.50",
   "published": true
 }
